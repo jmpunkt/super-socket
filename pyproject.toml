@@ -1,0 +1,16 @@
+[project]
+name = "super-socket"
+version = "0.1.0"
+authors = [{ name = "Jonas Meurer", email = "jmpunkt@outlook.com" }]
+description = "Add your description here"
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.13,<4.0"
+
+[tool.pyright]
+typeCheckingMode = "strict"
+
+[build-system]
+requires = ["setuptools>=78.1.0", "wheel>=0.45.1"]
+build-backend = "setuptools.build_meta"
