@@ -74,10 +74,13 @@ The service will automatically shutdown after 10 minutes without traffic.
 
 ## Example Usage
 
+In this example the loopback interface is continuously read.
+
 `pyproject.toml`
 ```toml
 [project]
 dependencies = [
+  "super-socket @ git+https://github.com/jmpunkt/super-socket",
 ]
 ```
 
